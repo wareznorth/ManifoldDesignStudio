@@ -1,0 +1,518 @@
+{
+  "format": "manifold-studio.hydraulic-symbol-library",
+  "version": 1,
+  "name": "Original hydraulic starter symbols",
+  "description": "Original editable linework based on public fluid-power conventions; not a certified symbol standard.",
+  "entries": [
+    {
+      "id": "basic:pump-fixed",
+      "name": "Fixed-displacement hydraulic pump",
+      "category": "Pumps and motors",
+      "dxf": "basic-pump-fixed.dxf",
+      "ports": [
+        {
+          "id": "S",
+          "name": "S",
+          "x": 0,
+          "y": -15
+        },
+        {
+          "id": "P",
+          "name": "P",
+          "x": 0,
+          "y": 15
+        }
+      ],
+      "reference_prefix": "P",
+      "description": "Single-direction fixed-displacement liquid pump. Filled triangle points outward; shaft is mechanical.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:motor-fixed",
+      "name": "Fixed-displacement hydraulic motor",
+      "category": "Pumps and motors",
+      "dxf": "basic-motor-fixed.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": 0,
+          "y": 15
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "x": 0,
+          "y": -15
+        }
+      ],
+      "reference_prefix": "M",
+      "description": "Single-direction fixed-displacement liquid motor. Filled triangle points inward.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:reservoir",
+      "name": "Open hydraulic reservoir",
+      "category": "Supply and storage",
+      "dxf": "basic-reservoir.dxf",
+      "ports": [
+        {
+          "id": "T",
+          "name": "T",
+          "x": 0,
+          "y": 10
+        }
+      ],
+      "reference_prefix": "T",
+      "description": "Open reservoir with a submerged return connection.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:cylinder-double",
+      "name": "Double-acting single-rod cylinder",
+      "category": "Actuators",
+      "dxf": "basic-cylinder-double.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": -7,
+          "y": -12
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "x": 5,
+          "y": -12
+        }
+      ],
+      "reference_prefix": "CYL",
+      "description": "Cap-end and rod-end fluid connections; rod extension is mechanical.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:cylinder-single",
+      "name": "Single-acting spring-return cylinder",
+      "category": "Actuators",
+      "dxf": "basic-cylinder-single.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": -7,
+          "y": -12
+        }
+      ],
+      "reference_prefix": "CYL",
+      "description": "One hydraulic connection with a mechanical return spring.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:check-valve",
+      "name": "Check valve",
+      "category": "Flow controls",
+      "dxf": "basic-check-valve.dxf",
+      "ports": [
+        {
+          "id": "IN",
+          "name": "IN",
+          "x": -15,
+          "y": 0
+        },
+        {
+          "id": "OUT",
+          "name": "OUT",
+          "x": 15,
+          "y": 0
+        }
+      ],
+      "reference_prefix": "CV",
+      "description": "Simplified ball/seat non-return valve; free flow is from IN to OUT.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:flow-control",
+      "name": "Adjustable flow restrictor",
+      "category": "Flow controls",
+      "dxf": "basic-flow-control.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": -15,
+          "y": 0
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "x": 15,
+          "y": 0
+        }
+      ],
+      "reference_prefix": "FCV",
+      "description": "Adjustable two-port restriction; no pressure compensation or bypass check is implied.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:relief-valve",
+      "name": "Adjustable pressure relief valve",
+      "category": "Pressure controls",
+      "dxf": "basic-relief-valve.dxf",
+      "ports": [
+        {
+          "id": "P",
+          "name": "P",
+          "x": 0,
+          "y": -15
+        },
+        {
+          "id": "T",
+          "name": "T",
+          "x": 0,
+          "y": 15
+        }
+      ],
+      "reference_prefix": "RV",
+      "description": "Simplified direct-acting adjustable relief function with inlet pressure pilot and spring setting.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:pressure-gauge",
+      "name": "Pressure gauge",
+      "category": "Measurement",
+      "dxf": "basic-pressure-gauge.dxf",
+      "ports": [
+        {
+          "id": "P",
+          "name": "P",
+          "x": 0,
+          "y": -12
+        }
+      ],
+      "reference_prefix": "PG",
+      "description": "Single fluid-pressure measuring connection.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:filter",
+      "name": "Hydraulic filter",
+      "category": "Conditioning",
+      "dxf": "basic-filter.dxf",
+      "ports": [
+        {
+          "id": "IN",
+          "name": "IN",
+          "x": -15,
+          "y": 0
+        },
+        {
+          "id": "OUT",
+          "name": "OUT",
+          "x": 15,
+          "y": 0
+        }
+      ],
+      "reference_prefix": "F",
+      "description": "Basic in-line fluid filter; no bypass or clogging indicator is implied.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:directional-4-3-closed",
+      "name": "4/3 directional valve - closed center",
+      "category": "Directional valves",
+      "dxf": "basic-directional-4-3-closed.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": -2.5,
+          "y": 10
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "x": 2.5,
+          "y": 10
+        },
+        {
+          "id": "P",
+          "name": "P",
+          "x": -2.5,
+          "y": -10
+        },
+        {
+          "id": "T",
+          "name": "T",
+          "x": 2.5,
+          "y": -10
+        }
+      ],
+      "reference_prefix": "DCV",
+      "description": "Three positions, four ports, blocked center, spring centered. Actuation method is intentionally unspecified.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:directional-3-2-nc",
+      "name": "3/2 directional valve - normally closed",
+      "category": "Directional valves",
+      "dxf": "basic-directional-3-2-nc.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": 5,
+          "y": 10
+        },
+        {
+          "id": "P",
+          "name": "P",
+          "x": 2.5,
+          "y": -10
+        },
+        {
+          "id": "T",
+          "name": "T",
+          "x": 7.5,
+          "y": -10
+        }
+      ],
+      "reference_prefix": "DCV",
+      "description": "Two-position solenoid/spring valve. Normal position blocks P and connects A to T; actuated position connects P to A.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:directional-2-2-nc",
+      "name": "2/2 directional valve - normally closed",
+      "category": "Directional valves",
+      "dxf": "basic-directional-2-2-nc.dxf",
+      "ports": [
+        {
+          "id": "A",
+          "name": "A",
+          "x": 5,
+          "y": 10
+        },
+        {
+          "id": "P",
+          "name": "P",
+          "x": 5,
+          "y": -10
+        }
+      ],
+      "reference_prefix": "DCV",
+      "description": "Two-position solenoid/spring shut-off valve. Normal position is blocked; actuated position opens P to A.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:accumulator",
+      "name": "Gas accumulator - simplified",
+      "category": "Supply and storage",
+      "dxf": "basic-accumulator.dxf",
+      "ports": [
+        {
+          "id": "P",
+          "name": "P",
+          "x": 0,
+          "y": -15
+        }
+      ],
+      "reference_prefix": "ACC",
+      "description": "Illustrative gas/liquid accumulator with separator. Select a specific accumulator type for production documentation.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Festo Didactic Fluid Power Product Guide: Hydraulic Symbol Teaching Materials",
+          "url": "https://media.festo.com/media/156206_documentation.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:external-pressure",
+      "name": "External pressure port",
+      "category": "Connections",
+      "dxf": "basic-external-pressure.dxf",
+      "ports": [
+        {
+          "id": "P",
+          "name": "P",
+          "x": 0,
+          "y": -10
+        }
+      ],
+      "reference_prefix": "PORT",
+      "description": "Named external circuit connection marker, not a pressure source or a simulation element.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    },
+    {
+      "id": "basic:external-return",
+      "name": "External return port",
+      "category": "Connections",
+      "dxf": "basic-external-return.dxf",
+      "ports": [
+        {
+          "id": "T",
+          "name": "T",
+          "x": 0,
+          "y": -10
+        }
+      ],
+      "reference_prefix": "PORT",
+      "description": "Named external circuit connection marker, not a pressure source or a simulation element.",
+      "sources": [
+        {
+          "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+          "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+        },
+        {
+          "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+          "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+        }
+      ],
+      "authorship": "original"
+    }
+  ]
+}

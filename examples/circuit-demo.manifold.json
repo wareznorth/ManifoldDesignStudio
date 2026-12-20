@@ -1,0 +1,1323 @@
+{
+  "schema_version": 1,
+  "name": "Original circuit canvas demonstration",
+  "block": {
+    "width": 120.0,
+    "depth": 80.0,
+    "height": 50.0
+  },
+  "bores": [
+    {
+      "name": "Top stepped cavity",
+      "face": "TOP",
+      "u": 40.0,
+      "v": 40.0,
+      "steps": [
+        {
+          "diameter": 24.0,
+          "length": 8.0,
+          "end_diameter": null
+        },
+        {
+          "diameter": 18.0,
+          "length": 12.0,
+          "end_diameter": null
+        },
+        {
+          "diameter": 10.0,
+          "length": 15.0,
+          "end_diameter": null
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "81ac7086-f826-4f9d-862c-95c0413ff1a0",
+      "library_source": null
+    },
+    {
+      "name": "Pressure passage",
+      "face": "LEFT",
+      "u": 40.0,
+      "v": 25.0,
+      "steps": [
+        {
+          "diameter": 10.0,
+          "length": 120.0,
+          "end_diameter": null
+        }
+      ],
+      "through": true,
+      "enabled": true,
+      "id": "048d0db9-03af-42cc-8f3d-5c85f554b382",
+      "library_source": null
+    },
+    {
+      "name": "Cross passage",
+      "face": "FRONT",
+      "u": 40.0,
+      "v": 25.0,
+      "steps": [
+        {
+          "diameter": 10.0,
+          "length": 80.0,
+          "end_diameter": null
+        }
+      ],
+      "through": true,
+      "enabled": true,
+      "id": "2a701780-1268-4a14-b429-2cd7bccb9d4e",
+      "library_source": null
+    },
+    {
+      "name": "Return passage",
+      "face": "RIGHT",
+      "u": 60.0,
+      "v": 15.0,
+      "steps": [
+        {
+          "diameter": 8.0,
+          "length": 75.0,
+          "end_diameter": null
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "88573e1c-82bb-425d-8132-cc716e44a7a0",
+      "library_source": null
+    },
+    {
+      "name": "Top service port",
+      "face": "TOP",
+      "u": 85.0,
+      "v": 60.0,
+      "steps": [
+        {
+          "diameter": 16.0,
+          "length": 7.0,
+          "end_diameter": null
+        },
+        {
+          "diameter": 8.0,
+          "length": 30.0,
+          "end_diameter": null
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "22b7eadb-6e76-490d-8cd5-5b706d4ede2c",
+      "library_source": null
+    }
+  ],
+  "imported_cavities": [],
+  "circuit": {
+    "format": "manifold-studio.circuit",
+    "version": 1,
+    "name": "Illustrative cylinder circuit",
+    "components": [
+      {
+        "symbol_id": "basic:pump-fixed",
+        "tag": "P1",
+        "x": -55,
+        "y": 5,
+        "rotation": 0,
+        "symbol_snapshot": {
+          "name": "Fixed-displacement hydraulic pump",
+          "category": "Pumps and motors",
+          "ports": [
+            {
+              "id": "S",
+              "name": "S",
+              "x": 0.0,
+              "y": -15.0
+            },
+            {
+              "id": "P",
+              "name": "P",
+              "x": 0.0,
+              "y": 15.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "circle",
+              "dashed": false,
+              "cy": 0.0,
+              "r": 6.5,
+              "cx": 0.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 6.5,
+              "x1": 0.0,
+              "y2": 15.0,
+              "x2": 0.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -6.5,
+              "x1": 0.0,
+              "y2": -15.0,
+              "x2": 0.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 0.0,
+              "x1": -6.5,
+              "y2": 0.0,
+              "x2": -12.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -1.2,
+              "x1": -6.5,
+              "y2": -1.2,
+              "x2": -12.0
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -2.0,
+                  1.0
+                ],
+                [
+                  2.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  5.0
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            }
+          ]
+        },
+        "manifold_feature_id": null,
+        "id": "13463860-b48b-4446-a43d-7b497bd670cc",
+        "port_nets": {}
+      },
+      {
+        "symbol_id": "basic:reservoir",
+        "tag": "T1",
+        "x": -55,
+        "y": -85,
+        "rotation": 0,
+        "symbol_snapshot": {
+          "name": "Open hydraulic reservoir",
+          "category": "Supply and storage",
+          "ports": [
+            {
+              "id": "T",
+              "name": "T",
+              "x": 0.0,
+              "y": 10.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -6.0,
+                  2.0
+                ],
+                [
+                  -6.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  2.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -2.0,
+              "x1": -5.0,
+              "y2": -2.0,
+              "x2": 5.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 10.0,
+              "x1": 0.0,
+              "y2": -3.0,
+              "x2": 0.0
+            }
+          ]
+        },
+        "manifold_feature_id": null,
+        "id": "0fe36ecf-54fe-4454-a41b-6285812f06b8",
+        "port_nets": {}
+      },
+      {
+        "symbol_id": "basic:filter",
+        "tag": "F1",
+        "x": -55,
+        "y": -40,
+        "rotation": 90,
+        "symbol_snapshot": {
+          "name": "Hydraulic filter",
+          "category": "Conditioning",
+          "ports": [
+            {
+              "id": "IN",
+              "name": "IN",
+              "x": -15.0,
+              "y": 0.0
+            },
+            {
+              "id": "OUT",
+              "name": "OUT",
+              "x": 15.0,
+              "y": 0.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -6.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  6.0
+                ],
+                [
+                  6.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -6.0
+                ]
+              ],
+              "closed": true,
+              "fill": false
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 0.0,
+              "x1": -15.0,
+              "y2": 0.0,
+              "x2": -6.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 0.0,
+              "x1": 6.0,
+              "y2": 0.0,
+              "x2": 15.0
+            },
+            {
+              "type": "line",
+              "dashed": true,
+              "y1": -5.0,
+              "x1": 0.0,
+              "y2": 5.0,
+              "x2": 0.0
+            }
+          ]
+        },
+        "manifold_feature_id": null,
+        "id": "507f6a68-dae2-4449-97a1-3b7350ac0ef9",
+        "port_nets": {}
+      },
+      {
+        "symbol_id": "basic:relief-valve",
+        "tag": "RV1",
+        "x": -15,
+        "y": -25,
+        "rotation": 0,
+        "symbol_snapshot": {
+          "name": "Adjustable pressure relief valve",
+          "category": "Pressure controls",
+          "ports": [
+            {
+              "id": "P",
+              "name": "P",
+              "x": 0.0,
+              "y": -15.0
+            },
+            {
+              "id": "T",
+              "name": "T",
+              "x": 0.0,
+              "y": 15.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -4.0,
+                  -4.0
+                ],
+                [
+                  4.0,
+                  -4.0
+                ],
+                [
+                  4.0,
+                  4.0
+                ],
+                [
+                  -4.0,
+                  4.0
+                ]
+              ],
+              "closed": true,
+              "fill": false
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -15.0,
+              "x1": 0.0,
+              "y2": -4.0,
+              "x2": 0.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 4.0,
+              "x1": 0.0,
+              "y2": 15.0,
+              "x2": 0.0
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  4.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  1.4
+                ],
+                [
+                  6.0,
+                  -1.4
+                ],
+                [
+                  7.0,
+                  1.4
+                ],
+                [
+                  8.0,
+                  -1.4
+                ],
+                [
+                  9.0,
+                  1.4
+                ],
+                [
+                  10.0,
+                  -1.4
+                ],
+                [
+                  11.0,
+                  1.4
+                ],
+                [
+                  12.0,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            },
+            {
+              "type": "polyline",
+              "dashed": true,
+              "points": [
+                [
+                  0.0,
+                  -9.0
+                ],
+                [
+                  -8.0,
+                  -9.0
+                ],
+                [
+                  -8.0,
+                  0.0
+                ],
+                [
+                  -4.0,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -3.0,
+              "x1": 0.0,
+              "y2": 1.6,
+              "x2": 0.0
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  -0.63,
+                  1.6
+                ],
+                [
+                  0.63,
+                  1.6
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -4.0,
+              "x1": 7.0,
+              "y2": 2.837244651700109,
+              "x2": 10.418622325850055
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  9.895382419115105,
+                  3.0988646050675843
+                ],
+                [
+                  10.941862232585006,
+                  2.575624698332634
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            }
+          ]
+        },
+        "manifold_feature_id": null,
+        "id": "45213703-20c5-4ead-bdcf-10ffbf5a4987",
+        "port_nets": {}
+      },
+      {
+        "symbol_id": "basic:directional-4-3-closed",
+        "tag": "V1",
+        "x": 25,
+        "y": 20,
+        "rotation": 0,
+        "symbol_snapshot": {
+          "name": "4/3 directional valve - closed center",
+          "category": "Directional valves",
+          "ports": [
+            {
+              "id": "A",
+              "name": "A",
+              "x": -2.5,
+              "y": 10.0
+            },
+            {
+              "id": "B",
+              "name": "B",
+              "x": 2.5,
+              "y": 10.0
+            },
+            {
+              "id": "P",
+              "name": "P",
+              "x": -2.5,
+              "y": -10.0
+            },
+            {
+              "id": "T",
+              "name": "T",
+              "x": 2.5,
+              "y": -10.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -15.0,
+                  -5.0
+                ],
+                [
+                  15.0,
+                  -5.0
+                ],
+                [
+                  15.0,
+                  5.0
+                ],
+                [
+                  -15.0,
+                  5.0
+                ]
+              ],
+              "closed": true,
+              "fill": false
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -5.0,
+              "x1": -5.0,
+              "y2": 5.0,
+              "x2": -5.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -5.0,
+              "x1": 5.0,
+              "y2": 5.0,
+              "x2": 5.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 10.0,
+              "x1": -2.5,
+              "y2": 3.0,
+              "x2": -2.5
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 3.0,
+              "x1": -3.8,
+              "y2": 3.0,
+              "x2": -1.2
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 10.0,
+              "x1": 2.5,
+              "y2": 3.0,
+              "x2": 2.5
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 3.0,
+              "x1": 1.2,
+              "y2": 3.0,
+              "x2": 3.8
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -10.0,
+              "x1": -2.5,
+              "y2": -3.0,
+              "x2": -2.5
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -3.0,
+              "x1": -3.8,
+              "y2": -3.0,
+              "x2": -1.2
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -10.0,
+              "x1": 2.5,
+              "y2": -3.0,
+              "x2": 2.5
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -3.0,
+              "x1": 1.2,
+              "y2": -3.0,
+              "x2": 3.8
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -3.5,
+              "x1": -12.5,
+              "y2": 2.2,
+              "x2": -12.5
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -12.5,
+                  3.5
+                ],
+                [
+                  -13.085,
+                  2.2
+                ],
+                [
+                  -11.915,
+                  2.2
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 3.5,
+              "x1": -7.5,
+              "y2": -2.2,
+              "x2": -7.5
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -7.5,
+                  -3.5
+                ],
+                [
+                  -6.915,
+                  -2.2
+                ],
+                [
+                  -8.085,
+                  -2.2
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -3.5,
+              "x1": 7.5,
+              "y2": 2.4421464874312444,
+              "x2": 11.744390348165174
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  12.5,
+                  3.5
+                ],
+                [
+                  11.268356267509233,
+                  2.782170830756916
+                ],
+                [
+                  12.220424428821115,
+                  2.102122144105573
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 3.5,
+              "x1": 7.5,
+              "y2": -2.4421464874312444,
+              "x2": 11.744390348165174
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  12.5,
+                  -3.5
+                ],
+                [
+                  12.220424428821115,
+                  -2.102122144105573
+                ],
+                [
+                  11.268356267509233,
+                  -2.782170830756916
+                ]
+              ],
+              "closed": true,
+              "fill": true
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -23.0,
+                  0.0
+                ],
+                [
+                  -22.0,
+                  1.4
+                ],
+                [
+                  -21.0,
+                  -1.4
+                ],
+                [
+                  -20.0,
+                  1.4
+                ],
+                [
+                  -19.0,
+                  -1.4
+                ],
+                [
+                  -18.0,
+                  1.4
+                ],
+                [
+                  -17.0,
+                  -1.4
+                ],
+                [
+                  -16.0,
+                  1.4
+                ],
+                [
+                  -15.0,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  15.0,
+                  0.0
+                ],
+                [
+                  16.0,
+                  1.4
+                ],
+                [
+                  17.0,
+                  -1.4
+                ],
+                [
+                  18.0,
+                  1.4
+                ],
+                [
+                  19.0,
+                  -1.4
+                ],
+                [
+                  20.0,
+                  1.4
+                ],
+                [
+                  21.0,
+                  -1.4
+                ],
+                [
+                  22.0,
+                  1.4
+                ],
+                [
+                  23.0,
+                  0.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            }
+          ]
+        },
+        "manifold_feature_id": "81ac7086-f826-4f9d-862c-95c0413ff1a0",
+        "id": "8fdb5ef8-85a3-4368-a23f-10503b38b7d1",
+        "port_nets": {}
+      },
+      {
+        "symbol_id": "basic:cylinder-double",
+        "tag": "CYL1",
+        "x": 25,
+        "y": 90,
+        "rotation": 0,
+        "symbol_snapshot": {
+          "name": "Double-acting single-rod cylinder",
+          "category": "Actuators",
+          "ports": [
+            {
+              "id": "A",
+              "name": "A",
+              "x": -7.0,
+              "y": -12.0
+            },
+            {
+              "id": "B",
+              "name": "B",
+              "x": 5.0,
+              "y": -12.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -10.0,
+                  -5.0
+                ],
+                [
+                  -10.0,
+                  5.0
+                ],
+                [
+                  8.0,
+                  5.0
+                ],
+                [
+                  8.0,
+                  1.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            },
+            {
+              "type": "polyline",
+              "dashed": false,
+              "points": [
+                [
+                  -10.0,
+                  -5.0
+                ],
+                [
+                  8.0,
+                  -5.0
+                ],
+                [
+                  8.0,
+                  -1.0
+                ]
+              ],
+              "closed": false,
+              "fill": false
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -5.0,
+              "x1": 1.0,
+              "y2": 5.0,
+              "x2": 1.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": 1.0,
+              "x1": 1.0,
+              "y2": 1.0,
+              "x2": 18.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -1.0,
+              "x1": 1.0,
+              "y2": -1.0,
+              "x2": 18.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -1.0,
+              "x1": 18.0,
+              "y2": 1.0,
+              "x2": 18.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -5.0,
+              "x1": -7.0,
+              "y2": -12.0,
+              "x2": -7.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -5.0,
+              "x1": 5.0,
+              "y2": -12.0,
+              "x2": 5.0
+            }
+          ]
+        },
+        "manifold_feature_id": null,
+        "id": "bc326177-1da0-4b1c-8627-2010c159d1fe",
+        "port_nets": {}
+      },
+      {
+        "symbol_id": "basic:pressure-gauge",
+        "tag": "G1",
+        "x": -15,
+        "y": 70,
+        "rotation": 0,
+        "symbol_snapshot": {
+          "name": "Pressure gauge",
+          "category": "Measurement",
+          "ports": [
+            {
+              "id": "P",
+              "name": "P",
+              "x": 0.0,
+              "y": -12.0
+            }
+          ],
+          "sources": [
+            {
+              "title": "HydraForce Solenoid Training Manual, Appendix B: Hydraulic Symbols",
+              "url": "https://www.hydraforce.com/globalassets/forms/solenoid-training-manual.pdf"
+            },
+            {
+              "title": "Parker Catalog 0700P: Fluid Power Graphic Symbols",
+              "url": "https://www.parker.com/content/dam/Parker-com/Literature/Literature-Files/pneumatic/Literature/FRL/0700P/0700P_Engineering_Data.pdf"
+            }
+          ],
+          "authorship": "original",
+          "primitives": [
+            {
+              "type": "circle",
+              "dashed": false,
+              "cy": 2.0,
+              "r": 5.0,
+              "cx": 0.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -3.0,
+              "x1": 0.0,
+              "y2": -12.0,
+              "x2": 0.0
+            },
+            {
+              "type": "line",
+              "dashed": false,
+              "y1": -0.5,
+              "x1": -2.5,
+              "y2": 4.5,
+              "x2": 2.5
+            },
+            {
+              "type": "arc",
+              "dashed": false,
+              "cy": 2.0,
+              "r": 3.8,
+              "cx": 0.0,
+              "start": 45.0,
+              "end": 135.0
+            }
+          ]
+        },
+        "manifold_feature_id": null,
+        "id": "88d63cb3-128f-43b3-a187-a2734e024f96",
+        "port_nets": {}
+      }
+    ],
+    "wires": [
+      {
+        "start": {
+          "component_id": "13463860-b48b-4446-a43d-7b497bd670cc",
+          "port_id": "S"
+        },
+        "end": {
+          "component_id": "507f6a68-dae2-4449-97a1-3b7350ac0ef9",
+          "port_id": "OUT"
+        },
+        "net": "TANK",
+        "bends": [],
+        "id": "d189dd6b-6b01-4a74-86f9-1b6bae20919c"
+      },
+      {
+        "start": {
+          "component_id": "507f6a68-dae2-4449-97a1-3b7350ac0ef9",
+          "port_id": "IN"
+        },
+        "end": {
+          "component_id": "0fe36ecf-54fe-4454-a41b-6285812f06b8",
+          "port_id": "T"
+        },
+        "net": "TANK",
+        "bends": [],
+        "id": "080de115-8fcd-48ff-8fda-b7898bd5e0d5"
+      },
+      {
+        "start": {
+          "component_id": "13463860-b48b-4446-a43d-7b497bd670cc",
+          "port_id": "P"
+        },
+        "end": {
+          "component_id": "8fdb5ef8-85a3-4368-a23f-10503b38b7d1",
+          "port_id": "P"
+        },
+        "net": "PRESSURE",
+        "bends": [
+          [
+            -35,
+            20
+          ],
+          [
+            -35,
+            10
+          ]
+        ],
+        "id": "85c7695b-bbe6-42c5-870e-3e12c54a9bce"
+      },
+      {
+        "start": {
+          "component_id": "13463860-b48b-4446-a43d-7b497bd670cc",
+          "port_id": "P"
+        },
+        "end": {
+          "component_id": "45213703-20c5-4ead-bdcf-10ffbf5a4987",
+          "port_id": "P"
+        },
+        "net": "PRESSURE",
+        "bends": [
+          [
+            -35,
+            20
+          ],
+          [
+            -35,
+            -40
+          ]
+        ],
+        "id": "da0f14f7-1238-4228-ba1c-df1a1c2cc3a8"
+      },
+      {
+        "start": {
+          "component_id": "13463860-b48b-4446-a43d-7b497bd670cc",
+          "port_id": "P"
+        },
+        "end": {
+          "component_id": "88d63cb3-128f-43b3-a187-a2734e024f96",
+          "port_id": "P"
+        },
+        "net": "PRESSURE",
+        "bends": [
+          [
+            -55,
+            58
+          ]
+        ],
+        "id": "b12cd350-2be3-493c-aa83-18eb547d37b6"
+      },
+      {
+        "start": {
+          "component_id": "45213703-20c5-4ead-bdcf-10ffbf5a4987",
+          "port_id": "T"
+        },
+        "end": {
+          "component_id": "0fe36ecf-54fe-4454-a41b-6285812f06b8",
+          "port_id": "T"
+        },
+        "net": "TANK",
+        "bends": [
+          [
+            70,
+            -10
+          ],
+          [
+            70,
+            -75
+          ]
+        ],
+        "id": "3effdf7d-4935-4321-8f19-8a4666b33c1f"
+      },
+      {
+        "start": {
+          "component_id": "8fdb5ef8-85a3-4368-a23f-10503b38b7d1",
+          "port_id": "T"
+        },
+        "end": {
+          "component_id": "0fe36ecf-54fe-4454-a41b-6285812f06b8",
+          "port_id": "T"
+        },
+        "net": "TANK",
+        "bends": [
+          [
+            90,
+            10
+          ],
+          [
+            90,
+            -75
+          ]
+        ],
+        "id": "2cab1f39-b563-4042-9661-c328265bdb6c"
+      },
+      {
+        "start": {
+          "component_id": "8fdb5ef8-85a3-4368-a23f-10503b38b7d1",
+          "port_id": "A"
+        },
+        "end": {
+          "component_id": "bc326177-1da0-4b1c-8627-2010c159d1fe",
+          "port_id": "A"
+        },
+        "net": "WORK_A",
+        "bends": [
+          [
+            4,
+            30
+          ],
+          [
+            4,
+            78
+          ]
+        ],
+        "id": "0e4d63c9-987c-49c5-b600-9ab8508036b8"
+      },
+      {
+        "start": {
+          "component_id": "8fdb5ef8-85a3-4368-a23f-10503b38b7d1",
+          "port_id": "B"
+        },
+        "end": {
+          "component_id": "bc326177-1da0-4b1c-8627-2010c159d1fe",
+          "port_id": "B"
+        },
+        "net": "WORK_B",
+        "bends": [
+          [
+            50,
+            30
+          ],
+          [
+            50,
+            78
+          ]
+        ],
+        "id": "f5320662-d7a8-4c66-adb9-52662fc4bd42"
+      }
+    ]
+  }
+}

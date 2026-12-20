@@ -1,0 +1,189 @@
+{
+  "format": "manifold-studio.cavity-library",
+  "version": 1,
+  "name": "Manifold Design Studio starter library",
+  "description": "Original parametric examples and independently sourced Sun download references. External CAD files stay in the user library.",
+  "entries": [
+    {
+      "id": "original:drill-6mm",
+      "name": "6 mm drill example",
+      "units": "mm",
+      "category": "Drill Hole",
+      "manufacturer": "Manifold Design Studio",
+      "description": "Original generic geometry for design and demonstration. Verify manufacturing suitability separately.",
+      "geometry": {
+        "kind": "parametric",
+        "segments": [
+          {
+            "diameter": 6,
+            "length": 20
+          }
+        ]
+      },
+      "ports": [],
+      "datum": {
+        "origin": "mouth",
+        "inward_axis": "+Z",
+        "u_axis": "+X",
+        "status": "defined"
+      },
+      "sources": [
+        {
+          "id": "author:manifold-studio",
+          "title": "Manifold Design Studio original demonstration definitions",
+          "publisher": "Manifold Design Studio",
+          "redistribution": "original",
+          "notes": "Independently authored examples, not a manufacturing standard."
+        }
+      ],
+      "metadata": {
+        "authorship": "original"
+      }
+    },
+    {
+      "id": "original:stepped-demo",
+      "name": "Stepped cavity example",
+      "units": "mm",
+      "category": "Custom Cavity",
+      "manufacturer": "Manifold Design Studio",
+      "description": "Original generic geometry for design and demonstration. Verify manufacturing suitability separately.",
+      "geometry": {
+        "kind": "parametric",
+        "segments": [
+          {
+            "diameter": 24,
+            "length": 6
+          },
+          {
+            "diameter": 18,
+            "length": 10
+          },
+          {
+            "diameter": 10,
+            "length": 14
+          },
+          {
+            "diameter": 10,
+            "end_diameter": 0,
+            "length": 3
+          }
+        ]
+      },
+      "ports": [],
+      "datum": {
+        "origin": "mouth",
+        "inward_axis": "+Z",
+        "u_axis": "+X",
+        "status": "defined"
+      },
+      "sources": [
+        {
+          "id": "author:manifold-studio",
+          "title": "Manifold Design Studio original demonstration definitions",
+          "publisher": "Manifold Design Studio",
+          "redistribution": "original",
+          "notes": "Independently authored examples, not a manufacturing standard."
+        }
+      ],
+      "metadata": {
+        "authorship": "original"
+      }
+    },
+    {
+      "id": "sun:T-10A",
+      "name": "T-10A",
+      "units": "mm",
+      "category": "Cartridge Valve Cavity",
+      "manufacturer": "Sun Hydraulics",
+      "description": "2-port Sun cavity reference. Download its official STEP model, then review its entry frame for placement. Port dimensions have not been entered.",
+      "geometry": {
+        "kind": "step_download",
+        "provider": "sun-hydraulics",
+        "code": "T-10A",
+        "download_url": "https://cmsimages.sunhydraulics.com/CavityDownloads/CavityFiles/T-10A.stp",
+        "source_page": "https://www.sunhydraulics.com/cavity/T-10A",
+        "storage": "user-local"
+      },
+      "ports": [],
+      "datum": {
+        "origin": "mouth",
+        "inward_axis": "+Z",
+        "u_axis": "+X",
+        "status": "review-required"
+      },
+      "sources": [
+        {
+          "id": "sun:general-cavity-information",
+          "title": "Sun general cavity information ? Cartridge Cavities and Cavity Tools",
+          "publisher": "Sun Hydraulics",
+          "url": "https://www.sunhydraulics.com/sites/default/files/media_library/tech_resources/uk_bm_geninfo.pdf",
+          "accessed": "2026-11-28",
+          "redistribution": "reference-only",
+          "notes": "Manufacturer document indexed text; full PDF fetch returned 403. Port dimensions and datum were not transcribed."
+        },
+        {
+          "id": "sun:step:T-10A",
+          "title": "Sun T-10A public STEP download reference",
+          "publisher": "Sun Hydraulics",
+          "url": "https://cmsimages.sunhydraulics.com/CavityDownloads/CavityFiles/T-10A.stp",
+          "accessed": "2026-11-28",
+          "redistribution": "reference-only",
+          "notes": "Public download endpoint returned HTTP 200. Model bytes are downloaded to the user library and are not bundled."
+        }
+      ],
+      "metadata": {
+        "published_port_count": 2,
+        "units_note": "Definition coordinates use millimetres; an external STEP file declares its own source units.",
+        "port_regions_status": "not-entered"
+      }
+    },
+    {
+      "id": "sun:T-11A",
+      "name": "T-11A",
+      "units": "mm",
+      "category": "Cartridge Valve Cavity",
+      "manufacturer": "Sun Hydraulics",
+      "description": "3-port Sun cavity reference. Download its official STEP model, then review its entry frame for placement. Port dimensions have not been entered.",
+      "geometry": {
+        "kind": "step_download",
+        "provider": "sun-hydraulics",
+        "code": "T-11A",
+        "download_url": "https://cmsimages.sunhydraulics.com/CavityDownloads/CavityFiles/T-11A.stp",
+        "source_page": "https://www.sunhydraulics.com/cavity/T-11A",
+        "storage": "user-local"
+      },
+      "ports": [],
+      "datum": {
+        "origin": "mouth",
+        "inward_axis": "+Z",
+        "u_axis": "+X",
+        "status": "review-required"
+      },
+      "sources": [
+        {
+          "id": "sun:general-cavity-information",
+          "title": "Sun general cavity information ? Cartridge Cavities and Cavity Tools",
+          "publisher": "Sun Hydraulics",
+          "url": "https://www.sunhydraulics.com/sites/default/files/media_library/tech_resources/uk_bm_geninfo.pdf",
+          "accessed": "2026-11-28",
+          "redistribution": "reference-only",
+          "notes": "Manufacturer document indexed text; full PDF fetch returned 403. Port dimensions and datum were not transcribed."
+        },
+        {
+          "id": "sun:step:T-11A",
+          "title": "Sun T-11A public STEP download reference",
+          "publisher": "Sun Hydraulics",
+          "url": "https://cmsimages.sunhydraulics.com/CavityDownloads/CavityFiles/T-11A.stp",
+          "accessed": "2026-11-28",
+          "redistribution": "reference-only",
+          "notes": "Public download endpoint returned HTTP 200. Model bytes are downloaded to the user library and are not bundled."
+        }
+      ],
+      "metadata": {
+        "published_port_count": 3,
+        "units_note": "Definition coordinates use millimetres; an external STEP file declares its own source units.",
+        "port_regions_status": "not-entered"
+      }
+    }
+  ]
+}

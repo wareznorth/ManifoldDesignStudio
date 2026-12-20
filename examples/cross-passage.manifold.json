@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "name": "Cross passage demo",
+  "block": {
+    "width": 120.0,
+    "depth": 80.0,
+    "height": 50.0
+  },
+  "bores": [
+    {
+      "name": "Top stepped cavity",
+      "face": "TOP",
+      "u": 40.0,
+      "v": 40.0,
+      "steps": [
+        {
+          "diameter": 24.0,
+          "length": 8.0
+        },
+        {
+          "diameter": 18.0,
+          "length": 12.0
+        },
+        {
+          "diameter": 10.0,
+          "length": 15.0
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "67362bcd-e4c8-44a6-884f-0b2e243c4147"
+    },
+    {
+      "name": "Pressure passage",
+      "face": "LEFT",
+      "u": 40.0,
+      "v": 25.0,
+      "steps": [
+        {
+          "diameter": 10.0,
+          "length": 120.0
+        }
+      ],
+      "through": true,
+      "enabled": true,
+      "id": "0f9c8c74-e8d8-44c7-a26c-e6e56770dc2c"
+    },
+    {
+      "name": "Cross passage",
+      "face": "FRONT",
+      "u": 40.0,
+      "v": 25.0,
+      "steps": [
+        {
+          "diameter": 10.0,
+          "length": 80.0
+        }
+      ],
+      "through": true,
+      "enabled": true,
+      "id": "f0ec6ca0-1073-4f7b-9d83-f725c582dd59"
+    },
+    {
+      "name": "Return passage",
+      "face": "RIGHT",
+      "u": 60.0,
+      "v": 15.0,
+      "steps": [
+        {
+          "diameter": 8.0,
+          "length": 75.0
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "309f912c-c117-4716-ad6e-97f4808e40f5"
+    },
+    {
+      "name": "Top service port",
+      "face": "TOP",
+      "u": 85.0,
+      "v": 60.0,
+      "steps": [
+        {
+          "diameter": 16.0,
+          "length": 7.0
+        },
+        {
+          "diameter": 8.0,
+          "length": 30.0
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "6ed379eb-4a90-4f28-902a-48fd52143b4c"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "name": "Library cavity example",
+  "block": {
+    "width": 120,
+    "depth": 120,
+    "height": 60
+  },
+  "bores": [
+    {
+      "name": "Stepped cavity example",
+      "face": "TOP",
+      "u": 60,
+      "v": 60,
+      "steps": [
+        {
+          "diameter": 24.0,
+          "length": 6.0,
+          "end_diameter": null
+        },
+        {
+          "diameter": 18.0,
+          "length": 10.0,
+          "end_diameter": null
+        },
+        {
+          "diameter": 10.0,
+          "length": 14.0,
+          "end_diameter": null
+        },
+        {
+          "diameter": 10.0,
+          "length": 3.0,
+          "end_diameter": 0.0
+        }
+      ],
+      "through": false,
+      "enabled": true,
+      "id": "8c64416f-d6cd-413e-b0b6-97067ca0ace4",
+      "library_source": {
+        "format": "manifold-studio.cavity-library",
+        "version": 1,
+        "id": "original:stepped-demo",
+        "name": "Stepped cavity example",
+        "vendor": "Manifold Design Studio",
+        "units": "mm",
+        "definition_sha256": "69ca7b0ce5c092414ec33f4b230b7a6172a89df259bf3bdf9dbeee5108ca837f",
+        "definition": {
+          "id": "original:stepped-demo",
+          "name": "Stepped cavity example",
+          "units": "mm",
+          "category": "Custom Cavity",
+          "manufacturer": "Manifold Design Studio",
+          "description": "Original generic geometry for design and demonstration. Verify manufacturing suitability separately.",
+          "geometry": {
+            "kind": "parametric",
+            "segments": [
+              {
+                "diameter": 24,
+                "length": 6
+              },
+              {
+                "diameter": 18,
+                "length": 10
+              },
+              {
+                "diameter": 10,
+                "length": 14
+              },
+              {
+                "diameter": 10,
+                "end_diameter": 0,
+                "length": 3
+              }
+            ]
+          },
+          "ports": [],
+          "datum": {
+            "origin": "mouth",
+            "inward_axis": "+Z",
+            "u_axis": "+X",
+            "status": "defined"
+          },
+          "sources": [
+            {
+              "id": "author:manifold-studio",
+              "title": "Manifold Design Studio original demonstration definitions",
+              "publisher": "Manifold Design Studio",
+              "redistribution": "original",
+              "notes": "Independently authored examples, not a manufacturing standard."
+            }
+          ],
+          "metadata": {
+            "authorship": "original"
+          }
+        }
+      }
+    }
+  ],
+  "imported_cavities": []
+}
